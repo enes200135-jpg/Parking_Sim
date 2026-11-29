@@ -1,8 +1,8 @@
 # Park Simülatörü
 
-Python ve Pygame ile geliştirilmiş 2 boyutlu bir park etme simülatörü. Rastgele oluşturulan bir otoparkta araba sür ve park etmiş arabalara ya da otopark sınırına çarpmadan boş bir yere park etmeye çalış.
+Python ve Pygame ile geliştirilmiş 2 boyutlu bir park etme simülatörü. Rastgele oluşturulan bir otoparkta araba sürüp, park etmiş arabalara ya da otopark sınırına çarpmadan boş bir yere park etmeye çalışırsın.
 
-Bu, geliştirme aşamasındaki bir prototiptir ve şu anda **klavye ile manuel olarak kontrol edilir**. Henüz bir makine öğrenmesi uygulanmamıştır.
+Bu geliştirme aşamasındaki bir prototip ve şu anda **klavye ile manuel olarak kontrol edilir**. Henüz bir makine öğrenmesi uygulanmamıştır.
 
 ## Özellikler
 
