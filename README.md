@@ -43,3 +43,9 @@ Proje klasöründe sanal ortam oluşturup etkinleştir:
 ```powershell
 py -m venv .venv
 .venv\Scripts\Activate.ps1
+```
+Pygame'i yükleyip simülatörü başlat:
+
+```powershell
+python -m pip install pygame==2.6.1
+python main.py
